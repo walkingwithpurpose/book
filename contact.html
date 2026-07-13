@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Benjamin | Walking With Purpose</title>
+    
+    <!-- Linked directly to your main stylesheet named script.css -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts Links -->
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <div class="logo">
+            <h1>Walking With Purpose</h1>
+            <p>By Benjamin Harrison Matovu</p>
+        </div>
+
+        <nav>
+<ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="active-page">Contact</a></li>
+</ul>
+        </nav>
+
+        <button id="openForm" class="buy-btn">
+            Get Your Copy
+        </button>
+    </header>
+
+    <!-- ================= CONTACT MAIN CONTENT ================= -->
+    <main style="background-color: #F5EFE6; min-height: 80vh; display: flex; align-items: center; padding: 60px 0;">
+        <section class="contact-section">
+            <div class="contact-container-split">
+                
+                <!-- Left Column: Direct Interactive Contacts Info -->
+                <div class="contact-info-left">
+                    <span class="section-subtitle">Get in Touch</span>
+                    <h2>Connect with Benjamin</h2>
+                    <div class="divider"></div>
+                    
+                    <p>
+                        Have a question about the book, an invite request for a speaking engagement, or a personal testimony you would love to share? Reach out directly via the options below.
+                    </p>
+                    
+                    <div class="info-blocks-stack">
+                        <!-- Email Contact Block -->
+                        <div class="info-item-card">
+                            <h4>Email Address</h4>
+                            <p><a href="mailto:Petruskakooza@gmail.com">Petruskakooza@gmail.com</a></p>
+                        </div>
+
+                        <!-- Phone Number Contact Block -->
+                        <div class="info-item-card">
+                            <h4>Phone Number</h4>
+                            <p><a href="tel:+256757011327">0757011327</a></p>
+                        </div>
+
+                        <!-- Location Contact Block -->
+                        <div class="info-item-card">
+                            <h4>Location</h4>
+                            <p>Kampala, Uganda</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- New Right Column: Image Container Element -->
+                <div class="contact-image-right">
+                    <!-- TIP: Replace 'contact-side.jpg' with your actual image path later -->
+                    <img src="C:\Users\user\Desktop\Harrison's book\Untitled design 4.jpg" alt="Walking With Purpose - Connect with Benjamin">
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= POPUP FORM ================= -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span id="close">&times;</span>
+            <br><br><br>
+            <h2>Order Your Copy</h2>
+            <p>Please complete the form below.</p>
+
+            <form action="https://formsubmit.co" method="POST">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_subject" value="New Book Order (Contact Page)">
+
+                <label>Full Name</label>
+                <input type="text" name="Full Name" placeholder="John Doe" required>
+
+                <label>Email Address</label>
+                <input type="email" name="Email" placeholder="example@email.com" required>
+
+                <label>Phone Number</label>
+                <input type="tel" name="Phone Number" placeholder="+256...">
+
+                <label>Number of Copies</label>
+                <input type="number" name="Copies" min="1" max="50" value="1">
+
+                <label>Message</label>
+                <textarea name="Message" rows="3" placeholder="Any questions or delivery instructions?"></textarea>
+
+                <button type="submit" class="submit-btn">
+                    Submit Order
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>
+            &copy; 2026 Walking With Purpose &bull; All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- Global shared javascript controls link -->
+    <script src="script.js"></script>
+
+</body>
+</html>

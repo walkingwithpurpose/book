@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Walking With Purpose | Benjamin Harrison Matovu</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+
+            <h1>Walking With Purpose</h1>
+
+            <p>By Benjamin Harrison Matovu</p>
+
+        </div>
+
+<nav>
+<ul>
+    <li><a href="index.html" class="active-page">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+        <button id="openForm" class="buy-btn">
+            Get Your Copy
+        </button>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h2>Discover Your God-Given Purpose</h2>
+		<div class="image-container">
+			<figure class="image-card">
+			<img src="C:\Users\user\Desktop\Harrison's book\Untitled design.jpg" alt="img">
+			<figcaption>The front cover</figcaption>
+			</figure>
+
+			<figure class="image-card">
+  			<img src="C:\Users\user\Desktop\Harrison's book\Untitled design 2.jpg" alt="img">
+  			<figcaption>The back cover</figcaption>
+  			</figure>
+		</div>
+		<br>
+
+            <p>
+                An inspiring journey that encourages readers to live intentionally,
+                strengthen their faith, and walk confidently in their purpose.
+            </p>
+
+            <button id="openForm2" class="buy-btn">
+                Order Your Copy
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= POPUP FORM ================= -->
+
+    <div id="popup" class="popup"
+    style="overflow-y: auto; ">
+
+        <div class="popup-content">
+
+            <span id="close">&times;</span>
+            <br><br><br>
+
+            <h2>Order Your Copy</h2>
+
+            <p>Please complete the form below.</p>
+
+            <form action="https://formsubmit.co/Petruskakooza@gmail.com" method="POST">
+
+                <input type="hidden" name="_captcha" value="false">
+
+                <input type="hidden" name="_subject" value="New Book Order">
+
+                <label>Full Name</label>
+
+                <input
+                    type="text"
+                    name="Full Name"
+                    placeholder="John Doe"
+                    required>
+
+                <label>Email Address</label>
+
+                <input
+                    type="email"
+                    name="Email"
+                    placeholder="example@email.com"
+                    required>
+
+                <label>Phone Number</label>
+
+                <input
+                    type="tel"
+                    name="Phone Number"
+                    placeholder="+256...">
+
+                <label>Number of Copies</label>
+
+                <input
+                    type="number"
+                    name="Copies"
+                    min="1"
+                    max="50"
+                    value="1">
+
+                <label>Message</label>
+
+                <textarea
+                    name="Message"
+                    rows="3"
+                    placeholder="Any questions or delivery instructions?"></textarea>
+
+
+                <button type="submit" class="submit-btn">
+                    Submit Order
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+    © 2026 Walking With Purpose • All publishing rights reserved to Benjamin Harrison Matovu.
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

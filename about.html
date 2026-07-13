@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About the Author | Walking With Purpose</title>
+    
+    <!-- Link to your main styling files -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts Links (Exactly matching your main index file) -->
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <div class="logo">
+            <h1>Walking With Purpose</h1>
+            <p>By Benjamin Harrison Matovu</p>
+        </div>
+
+<nav>
+ <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active-page">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+        <button id="openForm" class="buy-btn">
+            Get Your Copy
+        </button>
+    </header>
+
+    <!-- ================= MAIN ABOUT CONTENT ================= -->
+    <main style="background-color: #F5EFE6; min-height: 80vh; display: flex; align-items: center;">
+        <section class="about-section">
+            <div class="about-container">
+                
+                <!-- Author Portrait Container -->
+                <div class="about-image">
+                    <!-- TIP: Save your photo as 'author.jpg' inside your site folder -->
+                    <img src="C:\Users\user\Desktop\Harrison's book\Untitled design 3.jpg" alt="Benjamin Harrison Matovu Portrait">
+                </div>
+
+                <!-- Biography Copy Block -->
+                <div class="about-content">
+                    <span class="section-subtitle">Meet the Author</span>
+                    <h2>Benjamin Harrison Matovu</h2>
+                    <div class="divider"></div>
+                    
+                    <p>
+                        Benjamin Harrison Matovu is an inspirational author, thinker, and speaker dedicated to helping individuals uncover their God-given potential. Through deep spiritual insights, clear scriptural guidance, and practical daily wisdom, his writings empower readers to break free from self-imposed limitations and walk confidently into their divine callings.
+                    </p>
+                    
+                    <p>
+                        With a profound personal faith and a heart committed to community enrichment, Benjamin crafts structured, encouraging narratives that bridge timeless spiritual truth with contemporary reality. His goal is to provide everyday solutions for living an intentional, structured, and faith-filled life.
+                    </p>
+
+                    <p>
+                        When he isn't writing or speaking, Benjamin focuses on building resources that foster personal growth and intentional discipleship across communities.
+                    </p>
+                    
+
+<a href="contact.html" class="about-link">Get in Touch with Benjamin &rarr;</a>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= POPUP FORM (STAYS FUNCTIONAL HERE TOO) ================= -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span id="close">&times;</span>
+            <br><br><br>
+
+            <h2>Order Your Copy</h2>
+            <p>Please complete the form below.</p>
+
+            <form action="https://formsubmit.co" method="POST">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_subject" value="New Book Order (About Page)">
+
+                <label>Full Name</label>
+                <input type="text" name="Full Name" placeholder="John Doe" required>
+
+                <label>Email Address</label>
+                <input type="email" name="Email" placeholder="example@email.com" required>
+
+                <label>Phone Number</label>
+                <input type="tel" name="Phone Number" placeholder="+256...">
+
+                <label>Number of Copies</label>
+                <input type="number" name="Copies" min="1" max="50" value="1">
+
+                <label>Message</label>
+                <textarea name="Message" rows="3" placeholder="Any questions or delivery instructions?"></textarea>
+
+                <button type="submit" class="submit-btn">
+                    Submit Order
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>
+            &copy; 2026 Walking With Purpose &bull; All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- Global shared javascript controls engine link -->
+    <script src="script.js"></script>
+
+</body>
+</html>

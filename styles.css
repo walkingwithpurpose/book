@@ -1,0 +1,879 @@
+/* ==========================================
+   WALKING WITH PURPOSE - STYLESHEET
+========================================== */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F5EFE6;
+    color:#222;
+    line-height:1.6;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+header{
+
+    display:grid;
+    grid-template-columns:1fr 2fr auto;
+
+    align-items:center;
+
+    padding:20px 60px;
+
+    background:#F5EFE6;
+
+    border-bottom:2px solid #C96A1A;
+
+    position:sticky;
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 5px 12px rgba(0,0,0,.08);
+
+}
+
+/* Logo */
+
+.logo{
+    max-width:320px;
+}
+
+.logo h1{
+
+    font-family:'Cinzel',serif;
+
+    font-size:42px;
+
+    color:#C96A1A;
+
+    line-height:1.05;
+
+}
+
+.logo p{
+
+    margin-top:10px;
+
+    font-size:14px;
+
+    color:#5A4634;
+
+    letter-spacing:2px;
+
+}
+
+/* Navigation */
+
+nav{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    gap:40px;
+
+    list-style:none;
+
+}
+
+nav li{
+
+    white-space:nowrap;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:#222;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    position:relative;
+
+    transition:.3s;
+
+}
+
+nav a::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-6px;
+
+    left:0;
+
+    width:0;
+
+    height:2px;
+
+    background:#C96A1A;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#C96A1A;
+
+}
+
+nav a:hover::after{
+
+    width:100%;
+
+}
+
+/* Button */
+
+.buy-btn{
+
+    background:#D88B2B;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:15px 30px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    flex-shrink:0;
+
+}
+
+.buy-btn:hover{
+
+    background:#C96A1A;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero{
+
+    min-height:85vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:80px 10%;
+
+}
+
+.hero-text{
+
+    max-width:750px;
+
+}
+
+.hero h2{
+
+    font-family:'Cinzel',serif;
+
+    font-size:60px;
+
+    color:#C96A1A;
+
+    margin-bottom:25px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    color:#555;
+
+    margin-bottom:35px;
+
+}
+
+/* ==========================================
+   POPUP FORM
+========================================== */
+
+.popup{
+
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    z-index:999;
+
+}
+
+.popup-content{
+
+    background:#FDFBF7;
+
+    width:500px;
+    max-width:90%;
+
+    margin:60px auto;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    border-top:6px solid #C96A1A;
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.15);
+
+    animation:fadeIn .35s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(-30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+.popup h2{
+
+    color:#C96A1A;
+
+    margin-bottom:10px;
+
+}
+
+.popup p{
+
+    color:#666;
+
+    margin-bottom:25px;
+
+}
+
+.popup label{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    font-weight:600;
+
+}
+
+.popup input,
+.popup textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:18px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:15px;
+    resize: none; 
+
+}
+
+.popup input:focus,
+.popup textarea:focus{
+
+    outline:none;
+
+    border-color:#C96A1A;
+
+}
+
+.submit-btn{
+
+    width:100%;
+
+    background:#D88B2B;
+
+    color:white;
+
+    border:none;
+
+    padding:14px;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.submit-btn:hover{
+
+    background:#C96A1A;
+
+}
+
+#close{
+
+    float:right;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    color:#777;
+
+}
+
+#close:hover{
+
+    color:#C96A1A;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+
+    background:#5A4634;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+
+    margin-top:80px;
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:1000px){
+
+header{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+    gap:25px;
+
+}
+
+.logo{
+
+    margin:auto;
+
+}
+
+nav ul{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+.hero h2{
+
+    font-size:42px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+.buy-btn{
+
+    width:220px;
+
+    margin:auto;
+}
+
+}
+img {
+  width: 300px;
+  height: auto; /* Keeps the aspect ratio intact */ 
+  border-radius: 15%;
+  border: 1;
+  border-color:#5A4634 ;
+}
+.image-container {
+  display: flex;
+  gap: 21%; 
+  align-items: auto;   
+
+}
+.image-card figcaption {
+  font-size: 14px;
+  color: #7d8285;
+  text-align: center;
+  margin-top: 8px;
+}
+css.about-content h2 {
+    font-family: 'Cinzel', serif; /* Applies the premium serif heading font */
+}
+
+.about-content p, .section-subtitle, .about-link {
+    font-family: 'Poppins', sans-serif; /* Applies clean sans-serif body layout engine */
+}
+/* ==========================================
+   ABOUT PAGE STYLING LAYOUT
+========================================== */
+
+.about-section {
+    padding: 60px 10%;
+    width: 100%;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    border-radius: 15%;              /* Matches your book layout corner border styles */
+    border: 1px solid #5A4634;        /* Matches your dark charcoal-brown frame ring */
+    box-shadow: 0 10px 25px rgba(90, 70, 52, 0.15);
+}
+
+.about-content h2 {
+    font-family: 'Cinzel', serif;     /* Enforces your headline font asset */
+    font-size: 42px;
+    color: #C96A1A;                   /* Signature book-cover orange tone tint */
+    margin-bottom: 10px;
+}
+
+.about-content p {
+    font-family: 'Poppins', sans-serif;/* Enforces clean body tracking metrics */
+    font-size: 16px;
+    color: #5A4634;                   /* High contrast charcoal-brown text blocks */
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.section-subtitle {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #D88B2B;                   /* Accent sub-brand gold tone */
+    letter-spacing: 2px;
+    display: block;
+}
+
+.about-content .divider {
+    width: 60px;
+    height: 3px;
+    background: #C96A1A;
+    margin: 10px 0 25px 0;
+}
+
+.about-link {
+    font-family: 'Poppins', sans-serif;
+    color: #C96A1A;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.about-link:hover {
+    color: #5A4634;
+}
+
+/* Page Indicator highlight marker */
+nav a.active-page {
+    color: #C96A1A;
+}
+nav a.active-page::after {
+    width: 100%;
+}
+
+@media (max-width: 850px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .about-content .divider {
+        margin: 10px auto 25px auto;
+    }
+}
+/* ==========================================
+   CONTACT PAGE STYLING LAYOUT
+========================================== */
+
+/* 1. Main Outer Layout Box Context */
+.contact-section {
+    width: 100%;
+    padding: 0 10%;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr; /* Creates a beautifully balanced side-by-side layout split */
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: flex-start;
+}
+
+/* 2. Left Column - Info Content Styles */
+.contact-info h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 42px;
+    color: #C96A1A;                   /* Your signature brand orange color */
+    margin-bottom: 10px;
+}
+
+.contact-info p {
+    font-family: 'Poppins', sans-serif;
+    color: #5A4634;                   /* Your dark charcoal-brown body text color */
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.info-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-item h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #D88B2B;                   /* Your golden accent color for text labels */
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.info-item p {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 0;                 /* Resets default browser text margins inside layout stack */
+}
+
+.info-item p a {
+    color: #C96A1A;                   /* Makes email and phone numbers your brand orange */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.info-item p a:hover {
+    color: #5A4634;                   /* Subtle hover transition to dark charcoal-brown */
+}
+
+/* 3. Right Column - Message Card Form Elements */
+.contact-form-card {
+    background: #FDFBF7;              /* Clean cream card background matching your header palette */
+    padding: 40px;
+    border-radius: 20px;
+    border-top: 6px solid #C96A1A;    /* Elegant brand orange indicator line at the top */
+    box-shadow: 0 15px 35px rgba(90, 70, 52, 0.1); /* Soft branded shadows */
+}
+
+.contact-form-card h3 {
+    font-family: 'Cinzel', serif;
+    color: #5A4634;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.contact-form-card label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-size: 13px;
+    color: #5A4634;
+    text-align: left;
+}
+
+.contact-form-card input,
+.contact-form-card textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #D1C7BD;        /* Warm sand border outline tone */
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    background: #FDFBF7;
+    color: #222222;
+    resize: none;                     /* Disables box stretching handle artifact */
+    transition: all 0.25s ease;
+}
+
+/* Interactive focused glow for message field typing inputs */
+.contact-form-card input:focus,
+.contact-form-card textarea:focus {
+    outline: none;
+    border-color: #C96A1A;            /* Shifts from sand to your trademark brand orange */
+    box-shadow: 0 0 0 3px rgba(201, 106, 26, 0.15); /* Soft outer background glow */
+    background: #ffffff;
+}
+
+/* 4. Active Page Underline Highlighting System */
+nav a.active-page {
+    color: #C96A1A;
+}
+
+nav a.active-page::after {
+    width: 100%;
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE BREAKPOINT
+========================================== */
+@media (max-width: 850px) {
+    .contact-container {
+        grid-template-columns: 1fr;   /* Stacks left block cleanly on top of form card on mobile layouts */
+        gap: 40px;
+        text-align: center;
+    }
+    
+    .contact-info .divider {
+        margin: 10px auto 25px auto;   /* Centers decorative separator element dividers */
+    }
+}
+/* ==========================================
+   POPUP FORM (SCROLLING REGULATION)
+========================================== */
+
+.popup {
+    display: none;        /* Kept hidden until toggled by JS */
+    position: fixed;
+    inset: 0;
+    background: rgba(90, 70, 52, 0.7); /* Translucent branded backdrop overlay */
+    z-index: 9999;        /* Keeps it on top of all webpage elements */
+    
+    /* Layout positioning alignment system */
+    justify-content: center;
+    align-items: center;
+    padding: 20px;        /* Safeguard spacing on mobile screens */
+}
+
+.popup-content {
+    background: #FDFBF7;
+    width: 460px;
+    max-width: 100%;
+    padding: 35px;
+    border-radius: 20px;
+    border-top: 6px solid #C96A1A;
+    box-shadow: 0 20px 40px rgba(90, 70, 52, 0.15);
+    position: relative;
+    
+    /* --- THESE TWO LINES ENABLE THE SCROLL --- */
+    max-height: 85vh;     /* Caps the popup box to 85% of total screen height */
+    overflow-y: auto;     /* Forces vertical scrolling if elements overflow */
+}
+/* ==========================================
+   CONTACT PAGE STYLING LAYOUT (SPLIT SIDE-BY-SIDE)
+========================================== */
+
+.contact-section {
+    width: 100%;
+    padding: 0 10%;
+}
+
+.contact-container-split {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr; /* Splits space nicely between content and image */
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: center;               /* Vertically centers both columns next to each other */
+}
+
+.contact-info-left {
+    text-align: left;                  /* Elegant left-aligned text */
+}
+
+.contact-info-left h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 42px;
+    color: #C96A1A;
+    margin-bottom: 10px;
+}
+
+.contact-info-left .divider {
+    width: 60px;
+    height: 3px;
+    background: #C96A1A;
+    margin: 15px 0 25px 0;             /* Aligns separator bar to the left side */
+}
+
+.contact-info-left p {
+    font-family: 'Poppins', sans-serif;
+    color: #5A4634;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Stacks your information block cards vertically */
+.info-blocks-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;                  /* Keeps cards from stretching too wide */
+}
+
+.info-item-card {
+    background: #FDFBF7;
+    padding: 18px 25px;
+    border-radius: 12px;
+    border-left: 4px solid #C96A1A;    /* Left border accent strip */
+    box-shadow: 0 8px 20px rgba(90, 70, 52, 0.05);
+}
+
+.info-item-card h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #D88B2B;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.info-item-card p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #5A4634;
+    margin: 0;
+}
+
+.info-item-card p a {
+    color: #C96A1A;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.info-item-card p a:hover {
+    color: #5A4634;
+}
+
+/* Right Side Image Frame Sizing */
+.contact-image-right {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-image-right img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 15%;                /* Matches your main page book covers border radius style */
+    border: 1px solid #5A4634;         /* Dark charcoal-brown outer line border frame */
+    box-shadow: 0 15px 35px rgba(90, 70, 52, 0.12);
+    object-fit: cover;
+}
+
+/* ==========================================
+   MOBILE BREAKPOINT
+========================================== */
+@media (max-width: 850px) {
+    .contact-container-split {
+        grid-template-columns: 1fr;    /* Stacks text nicely above image on mobile layouts */
+        gap: 40px;
+    }
+    
+    .contact-info-left {
+        text-align: center;            /* Centers texts on phones */
+    }
+    
+    .contact-info-left .divider {
+        margin: 15px auto 25px auto;   /* Centers divider line dynamically */
+    }
+    
+    .info-blocks-stack {
+        margin: 0 auto;                /* Centers details stack layout inside mobile grid boundaries */
+    }
+    
+    .contact-image-right img {
+        max-width: 320px;              /* Shaves size on narrow device frames */
+    }
+}
